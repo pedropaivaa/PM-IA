@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "FastReply AI",
+    "slug": "fastreply-ai-expo-js",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "softwareKeyboardLayoutMode": "pan"
+    }
+  }
+}
